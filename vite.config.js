@@ -9,5 +9,11 @@ export default defineConfig({
     port: 5173,
     strictPort: false,
   },
+  build: {
+    outDir: 'dist',
+    assetsDir: 'assets',
+    sourcemap: false,
+    minify: 'terser',
+  },
 })
 
